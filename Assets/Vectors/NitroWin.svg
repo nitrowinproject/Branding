@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="2000"
+   height="1000"
+   viewBox="0 0 529.16665 264.58333"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="NitroWin.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   inkscape:export-filename="..\Images\NitroWin.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     inkscape:zoom="0.5"
+     inkscape:cx="893"
+     inkscape:cy="363"
+     inkscape:window-width="1920"
+     inkscape:window-height="1009"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg1" />
+  <defs
+     id="defs1" />
+  <rect
+     style="display:inline;fill:#2d222e;fill-opacity:1;stroke:none;stroke-width:13.2292;stroke-dasharray:none"
+     id="rect3"
+     width="529.16669"
+     height="264.58334"
+     x="-1.6005859e-05"
+     y="-8.0029295e-06"
+     inkscape:label="Background"
+     rx="105.83333" />
+  <path
+     id="circle4"
+     style="display:inline;fill:#7d7688;fill-opacity:1;stroke:none;stroke-width:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+     inkscape:label="Cloud"
+     d="M 149.23223,39.687498 A 63.468697,63.995227 0 0 0 104.38846,58.395399 50.092208,50.507767 0 0 0 89.779527,56.200184 50.092208,50.507767 0 0 0 39.687498,106.7077 a 50.092208,50.507767 0 0 0 11.428243,32.11276 55.817956,56.281016 0 0 0 -2.528528,16.74626 55.817956,56.281016 0 0 0 55.818297,56.28081 55.817956,56.281016 0 0 0 44.63087,-22.4808 55.234919,55.693142 0 0 0 48.15727,28.41687 55.234919,55.693142 0 0 0 45.85249,-24.64035 46.447954,46.833282 0 0 0 40.87296,24.58712 46.447954,46.833282 0 0 0 16.20211,-2.94193 60.021845,60.51978 0 0 0 33.20934,10.10739 60.021845,60.51978 0 0 0 34.96583,-11.33006 45.43383,45.810744 0 0 0 19.31872,4.34754 45.43383,45.810744 0 0 0 40.05181,-24.18354 40.272288,40.606382 0 0 0 21.53977,6.29625 40.272288,40.606382 0 0 0 40.27248,-40.6063 40.272288,40.606382 0 0 0 -6.76755,-22.53041 45.222181,45.597339 0 0 0 6.07146,-22.82134 A 45.222181,45.597339 0 0 0 443.56103,68.470753 45.222181,45.597339 0 0 0 433.5327,69.605567 60.214666,60.7142 0 0 0 396.03835,56.399139 60.214666,60.7142 0 0 0 373.0687,60.990073 57.08918,57.562786 0 0 0 337.28535,48.278705 57.08918,57.562786 0 0 0 307.66442,56.633233 64.351041,64.884891 0 0 0 268.5221,43.250071 64.351041,64.884891 0 0 0 228.81342,57.0761 55.984151,56.448589 0 0 0 205.85203,52.109995 55.984151,56.448589 0 0 0 189.81166,54.476259 63.468697,63.995227 0 0 0 149.23223,39.687498 Z" />
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:66.1458px;font-family:'Super Carbon';-inkscape-font-specification:'Super Carbon';letter-spacing:0px;writing-mode:lr-tb;direction:ltr;display:inline;fill:#bcafb6;fill-opacity:1;stroke:none;stroke-width:39.6875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+     x="74.182594"
+     y="151.80467"
+     id="text1"
+     inkscape:label="Text"><tspan
+       sodipodi:role="line"
+       style="font-size:66.1458px;fill:#bcafb6;fill-opacity:1;stroke:none;stroke-width:39.6875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       x="74.182594"
+       y="151.80467"
+       id="tspan2">NitroWin</tspan></text>
+</svg>
