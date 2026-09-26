@@ -26,7 +26,7 @@ The font in the NitroWin logo is called [Super Carbon](https://www.dafont.com/fs
 
 ## :scroll: License
 
-All files in this repository are licensed under [CC-BY-SA 4.0](LICENSE).
+All files in this repository are licensed under the [GPL-3.0](LICENSE).
 
 All external files are licensed under their respective licenses and/or terms and conditions.
 
